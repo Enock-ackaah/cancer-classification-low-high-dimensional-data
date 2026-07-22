@@ -105,3 +105,100 @@ Supervisor: Dr. Sujay Datta
 - Implement feature selection approaches
 - Apply explainable AI (XAI) techniques
 - Extend analysis to additional genomic datasets
+
+## Limitations
+
+This study has several limitations that should be considered when interpreting
+the results:
+
+- The Breast Tissue dataset contains only 106 observations and 9 predictors.
+  Although it represents a relatively low-dimensional classification problem,
+  the limited sample size reduces the precision and generalizability of the
+  reported performance estimates.
+
+- The osteosarcoma DNA-methylation dataset has an extreme high-dimensional,
+  small-sample structure, with approximately 480,000 CpG features but only
+  15 samples used in the final classification analysis.
+
+- Model performance in the DNA-methylation analysis was highly sensitive to the
+  selected train-test partition. Therefore, high performance under an individual
+  split may reflect the specific allocation of samples rather than stable
+  predictive ability.
+
+- Principal Component Analysis reduced the dimensionality of the methylation
+  data, but it may also have removed potentially relevant information contained
+  in the original CpG features. Model performance was also affected by the
+  number of principal components retained.
+
+- The study relied primarily on train-test partitioning. More robust evaluation
+  strategies, including repeated cross-validation, nested validation, and
+  independent external validation, would provide stronger estimates of model
+  reliability.
+
+- No independent external dataset was used to determine whether the fitted
+  models would generalize to patients or samples obtained from another
+  population, institution, or laboratory.
+
+- The models were developed for methodological and educational research. They
+  have not been clinically validated and should not be used for diagnosis,
+  treatment selection, or other patient-care decisions.
+
+Future research should use larger development cohorts, independent validation
+datasets, regularization and feature-selection methods, and more comprehensive
+reliability-assessment frameworks.
+
+## Citation
+
+Please cite the original master’s paper as:
+
+> Ackaah, E. K. (2026). *Cancer Classification in Low- and
+> High-Dimensional Data: A Comparative Study Using Supervised and
+> Semi-Supervised Machine Learning* [Master’s paper, The University
+> of Akron].
+
+### BibTeX
+
+```bibtex
+@mastersthesis{ackaah2026cancer,
+  author  = {Ackaah, Enock Kumi},
+  title   = {Cancer Classification in Low- and High-Dimensional Data:
+             A Comparative Study Using Supervised and Semi-Supervised
+             Machine Learning},
+  school  = {The University of Akron},
+  year    = {2026},
+  address = {Akron, Ohio},
+  type    = {Master's Paper}
+}
+```
+
+A journal manuscript based on this research has been submitted to
+*Precision Oncology*. The journal citation and DOI will be added after
+publication.
+
+## License
+
+The original code developed for this repository is available under the
+[MIT License](LICENSE).
+
+The datasets used in this study were obtained from external sources and remain
+subject to the terms, licenses, and citation requirements of their original
+providers. The MIT License does not transfer ownership of or grant additional
+rights to those datasets.
+
+Unless explicitly stated otherwise, the master’s paper, manuscript text,
+tables, figures, and third-party materials are not covered by the software
+license. Users should cite the original study and data sources when reusing
+the analysis.
+
+## Author
+
+**Enock Kumi Ackaah**  
+M.S. in Statistics, The University of Akron  
+Applied Statistics | Machine Learning | Biomedical Data Science
+
+- GitHub: [Enock-ackaah](https://github.com/Enock-ackaah)
+- LinkedIn: [Enock Kumi Ackaah](https://www.linkedin.com/in/ackaah-enock-kumi)
+- Email: kumiackaahenock@gmail.com
+
+**Research Advisor:** Professor Sujay Datta  
+Department of Statistics, The University of Akron
